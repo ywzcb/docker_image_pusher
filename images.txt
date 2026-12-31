@@ -67,4 +67,4 @@
 #tomcat:11.0.29
 #tomcat:9.0.124
 #grafana/grafana:13.3.2
-moodle/moodle
+moodlehq/moodle-php-apache:8.3
