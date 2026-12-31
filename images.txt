@@ -68,4 +68,4 @@
 #tomcat:9.0.124
 #grafana/grafana:13.3.2
 #moodlehq/moodle-php-apache:8.3
-mariadb:11.7
+mariadb:11.4
